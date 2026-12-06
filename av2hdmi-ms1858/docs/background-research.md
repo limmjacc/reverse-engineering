@@ -53,9 +53,11 @@ Confidence: high on the function, low on the exact variant and pinout.
 
 Confidence: high.
 
+See [how-it-works.md](how-it-works.md) for the signal path, each part's job and the box's functional gaps.
+
 ## Prior work worth reading
 
-- [astauffenberg/MS1858](https://github.com/astauffenberg/MS1858): MS1858E research archive covering the 8051 firmware, the EEPROM overlay and the register map. Its author warns that some experiments modify EEPROM-resident code.
+- astauffenberg/MS1858: an MS1858E research archive (8051 firmware, EEPROM overlay, register map). The repo returned 404 on 2026-12-06, so it may have been removed or made private.
 - [domin746826/MS1858E-Reverse-Engineering, issue 2](https://github.com/domin746826/MS1858E-Reverse-Engineering/issues/2): EEPROM header contents and an EEPROM image editor. Not all fields are verified on hardware.
 - [kraln/macrosilicon_firmware](https://github.com/kraln/macrosilicon_firmware): custom EEPROM firmware for MacroSilicon USB video chips, rebuilt from mask ROM disassembly. It covers a related family, not the MS1858.
 - [BertoldVdb/ms-tools](https://github.com/BertoldVdb/ms-tools) and [sandbox-pokhara/ms21xx-firmware-research](https://github.com/sandbox-pokhara/ms21xx-firmware-research): tools and notes for MS2106, MS2109 and MS2130.
