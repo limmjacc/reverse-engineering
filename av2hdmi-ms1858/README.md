@@ -19,7 +19,6 @@ A cheap composite video (RCA) to HDMI converter box. The goal is to identify the
 | [IMG_1268-eeprom-regulator.jpg](photos/IMG_1268-eeprom-regulator.jpg) | T24C08A EEPROM (U13) and AMS1117-3.3 regulator (U15) |
 | [IMG_1269-es7241-audio-adc.jpg](photos/IMG_1269-es7241-audio-adc.jpg) | ES7241 audio ADC (U6) |
 
-
 ## Identified components
 
 All markings were read from the photos. Part functions come from public datasheets and listings. See [docs/background-research.md](docs/background-research.md) for sources and confidence levels.
